@@ -1,4 +1,4 @@
-﻿// ─── Content model ────────────────────────────────────────────────────────────
+// ─── Content model ────────────────────────────────────────────────────────────
 // Edit THIS FILE ONLY to update copy, links, and media.
 //
 // Adding / swapping media is a ONE-LINE edit inside the media[] array.
@@ -37,7 +37,7 @@ export const projects: Project[] = [
     tags: ['Python', 'Go', 'FastAPI', 'Kubernetes', 'RabbitMQ', 'PostgreSQL', 'GitHub Apps', 'React'],
     media: [],
     demo: 'https://otto.taufi.dev',
-    repo: 'https://github.com/Taufik041',
+    repo: 'https://github.com/Taufik041/otto',
   },
   {
     slug: 'flow-generator',
@@ -53,9 +53,10 @@ export const projects: Project[] = [
     title: 'langgenie.ai - distributed speech AI',
     icon: 'wave',
     description:
-      'Fault-tolerant, message-driven speech platform: RabbitMQ, PostgreSQL and FastAPI with streaming results and priority queues across autoscaling GPU workers. Fine-tuned OpenAI Whisper for Odia detection, transcription and translation at ~90% accuracy. Now being re-architected onto Kubernetes with KServe/vLLM serving and KEDA queue-depth autoscaling.',
+      'Fault-tolerant, message-driven speech platform: RabbitMQ, PostgreSQL and FastAPI with streaming results and priority queues across autoscaling GPU workers. Fine-tuned OpenAI Whisper for Odia detection, transcription and translation at ~90% accuracy. Moving model serving to Kubernetes with KServe/vLLM and KEDA queue-depth autoscaling.',
     tags: ['RabbitMQ', 'FastAPI', 'Whisper', 'GPU autoscaling', 'KEDA', 'vLLM'],
     media: [],
+    demo: 'https://langgenie.taufi.dev',
   },
   {
     slug: 'eks-gitops',
@@ -78,10 +79,14 @@ export const person = {
   availability: 'Open to backend, platform and DevOps roles - remote or relocation.',
   headline:     'I build systems that stay calm when thousands of people hit them at once.',
   subline:
-    'I run the Revenue department on Odisha\u2019s WhatsApp government platform - 75,000+ citizens served through 156,000+ conversations - and build the infrastructure behind it: message-driven backends, speech AI, GitOps on Kubernetes, and an autonomous coding agent on the side.',
+    'I own the Revenue and CHSE services on Odisha\u2019s WhatsApp government platform - 75,000+ citizens served - and build message-driven backends, speech AI and GitOps on Kubernetes, plus Otto, a cloud-native coding agent, on the side.',
   github:   'https://github.com/Taufik041',
   linkedin: 'https://www.linkedin.com/in/taufik-khan/',
   resume:   '/resume.pdf',          // replace public/resume.pdf to update
+  resumes: [
+    { label: 'Backend résumé', href: '/resume-backend.pdf' },
+    { label: 'Cloud / DevOps résumé', href: '/resume-cloud.pdf' },
+  ],
   email:    'hello@taufi.dev',
 };
 
@@ -107,10 +112,9 @@ export const experiences: Experience[] = [
       'Grew Revenue into the busiest department on the platform: 75,000+ citizens served and nearly 50% of all platform traffic, absorbing a launch-day peak of 10,800+ applications with a 99% success rate.',
       'Shipped 15+ Revenue services as WhatsApp Flows - residence, income and caste certificates, mutation, legal heir, land conversion and partition, Bhulekh RoR lookup, grievances. A citizen finishes an application in a median of 1.4 minutes.',
       'Launched CHSE Odisha services on WhatsApp - marksheet and certificate verification, migration and provisional certificates, authentication of originals - serving 2,000+ students in the first three months.',
-      'Built a RAG-based internal agent that turns PDF, image and text specs into production WhatsApp Flow JSON (bilingual English/Odia), cutting manual flow authoring by 90%.',
+      'Spearheaded a RAG-based internal agent that turns PDF, image and text specs into production WhatsApp Flow JSON (bilingual English/Odia), cutting manual flow authoring by 90%.',
       'Architected langgenie.ai, a distributed speech AI platform: fault-tolerant, message-driven backend on RabbitMQ, PostgreSQL and FastAPI, with streaming results and priority queues across autoscaling GPU workers.',
-      'Built the data pipeline to fine-tune OpenAI Whisper for Odia detection, transcription and translation, reaching ~90% accuracy on regional datasets.',
-      'Re-architecting langgenie onto Kubernetes with KServe/vLLM model serving and KEDA queue-depth autoscaling (in progress).',
+      'Created the data pipeline to fine-tune OpenAI Whisper for Odia detection, transcription and translation, reaching ~90% accuracy on regional datasets.',
     ],
   },
 ];
@@ -118,7 +122,7 @@ export const experiences: Experience[] = [
 // ─── About blurb ─────────────────────────────────────────────────────────────
 export const about = {
   lead: "I'm a backend and platform engineer in Bhubaneswar. I build the systems behind public digital services - high-concurrency WhatsApp pipelines, speech AI, and the Kubernetes infrastructure that keeps them running.",
-  body: "I care about software that stays quiet under load: fault-tolerant queues, clean job lifecycles, GitOps you can trust, and platforms that scale to zero when no one's looking. Lately that means LLM agents too - a RAG agent that writes WhatsApp Flows at work, and Otto, an autonomous coding agent that turns a chat message into a pull request.",
+  body: "I care about software that stays quiet under load: fault-tolerant queues, clean job lifecycles, GitOps you can trust, and platforms that scale to zero when no one's looking. Lately that means LLM agents too - a RAG agent that writes WhatsApp Flows at work, and Otto, a cloud-native coding agent that turns a chat message into a pull request.",
 };
 
 // ─── Stack (grouped) ─────────────────────────────────────────────────────────
