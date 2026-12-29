@@ -53,7 +53,7 @@ export const projects: Project[] = [
     title: 'langgenie.ai - distributed speech AI',
     icon: 'wave',
     description:
-      'Fault-tolerant, message-driven speech platform: RabbitMQ, PostgreSQL and FastAPI with streaming results and priority queues across autoscaling GPU workers. Fine-tuned OpenAI Whisper for Odia detection, transcription and translation at ~90% accuracy. Moving model serving to Kubernetes with KServe/vLLM and KEDA queue-depth autoscaling.',
+      'Fault-tolerant, message-driven speech platform: RabbitMQ, PostgreSQL and FastAPI with streaming results and priority queues, running 100+ concurrent jobs on a minimum of 2 autoscaling GPU workers, with a sharded database designed to scale to 1,000. Fine-tuned OpenAI Whisper for Odia detection, transcription and translation at ~90% accuracy. Moving model serving to Kubernetes with KServe/vLLM and KEDA queue-depth autoscaling.',
     tags: ['RabbitMQ', 'FastAPI', 'Whisper', 'GPU autoscaling', 'KEDA', 'vLLM'],
     media: [],
     demo: 'https://langgenie.taufi.dev',
@@ -114,7 +114,7 @@ export const experiences: Experience[] = [
       'Integrated IGR e-Registration services (certified copy, marriage registration under Sections 5 and 15, encumbrance certificate, society registration, status and certificate download) and VATIS dealer VAT/CST registration for the Commercial Taxes & GST department into WhatsApp Flows, working directly against each department\u2019s APIs.',
       'Launched CHSE Odisha services on WhatsApp - marksheet and certificate verification, migration and provisional certificates, authentication of originals - serving 2,000+ students in the first three months.',
       'Spearheaded a RAG-based internal agent that turns PDF, image and text specs into production WhatsApp Flow JSON (bilingual English/Odia), cutting manual flow authoring by 90%.',
-      'Architected langgenie.ai, a distributed speech AI platform: fault-tolerant, message-driven backend on RabbitMQ, PostgreSQL and FastAPI, with streaming results and priority queues across autoscaling GPU workers.',
+      'Architected langgenie.ai, a distributed speech AI platform: fault-tolerant, message-driven backend on RabbitMQ, PostgreSQL and FastAPI, with streaming results and priority queues across autoscaling GPU workers (minimum 2), handling 100+ concurrent jobs and designed to scale to 1,000 on a sharded database.',
       'Created the data pipeline to fine-tune OpenAI Whisper for Odia detection, transcription and translation, reaching ~90% accuracy on regional datasets.',
     ],
   },
