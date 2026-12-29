@@ -70,9 +70,7 @@ export default function LandingPage() {
             <div className="flex items-center gap-1">
               <GhostLink href={person.github} external>GitHub</GhostLink>
               <GhostLink href={person.linkedin} external>LinkedIn</GhostLink>
-              {person.resumes.map((r) => (
-                <GhostLink key={r.href} href={r.href}>{r.label}</GhostLink>
-              ))}
+              <GhostLink href="/resume">Résumé</GhostLink>
             </div>
           </div>
         </div>
@@ -307,18 +305,13 @@ export default function LandingPage() {
             >
               GitHub
             </a>
-            {person.resumes.map((r) => (
-            <a
-              key={r.href}
-              href={r.href}
-              target="_blank"
-              rel="noopener noreferrer"
+            <Link
+              href="/resume"
               className="inline-flex items-center gap-2 rounded-btn border px-[20px] py-[13px] text-[15px] no-underline transition-colors hover:bg-[var(--surface)] hover:border-[var(--border-strong)]"
               style={{ borderColor: 'var(--border)', color: 'var(--text)' }}
             >
-              {r.label}
-            </a>
-            ))}
+              Résumé
+            </Link>
           </div>
         </div>
       </section>

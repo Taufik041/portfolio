@@ -83,10 +83,6 @@ export const person = {
   github:   'https://github.com/Taufik041',
   linkedin: 'https://www.linkedin.com/in/taufik-khan/',
   resume:   '/resume.pdf',          // replace public/resume.pdf to update
-  resumes: [
-    { label: 'Backend résumé', href: '/resume-backend.pdf' },
-    { label: 'Cloud / DevOps résumé', href: '/resume-cloud.pdf' },
-  ],
   email:    'hello@taufi.dev',
 };
 

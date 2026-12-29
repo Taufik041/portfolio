@@ -4,6 +4,7 @@ import './globals.css';
 import { Providers } from '@/components/providers';
 import { Nav } from '@/components/nav';
 import { Footer } from '@/components/footer';
+import { SiteAnalytics } from '@/components/analytics';
 import { person } from '@/content';
 
 const inter = Inter({
@@ -40,6 +41,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <Footer />
           </div>
         </Providers>
+        <SiteAnalytics />
       </body>
     </html>
   );

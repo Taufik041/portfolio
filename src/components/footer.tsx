@@ -11,9 +11,7 @@ export function Footer() {
         <div className="flex gap-5">
           <FooterLink href={person.github}>GitHub</FooterLink>
           <FooterLink href={person.linkedin}>LinkedIn</FooterLink>
-          {person.resumes.map((r) => (
-            <FooterLink key={r.href} href={r.href}>{r.label}</FooterLink>
-          ))}
+          <FooterLink href="/resume">Résumé</FooterLink>
         </div>
       </div>
     </footer>
